@@ -1,0 +1,28 @@
+# AWS credentials
+.aws/
+credentials
+
+# Private keys
+*.pem
+*.ppk
+*.key
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
