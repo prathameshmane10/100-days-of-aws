@@ -53,6 +53,8 @@ name, key type and AWS region.
 
 ![EC2 Key Pair Created](key-pair-created.png)
 
+The EC2 Key Pairs page confirms that the `datacenter-kp` RSA key pair was created successfully in the US East (N. Virginia) region.
+
 ## Key Learnings
 
 - Understood the purpose of EC2 key pairs.
